@@ -1,3 +1,8 @@
+**__NOTE__: This wiki page was converted from the [Google Code Repo Wiki]
+(https://code.google.com/p/vss2svn/wiki/Welcome). Some formatting may not
+have survived, and some links may be broken. See <a href="/irontoby/vss2svn/">
+the README page</a> for more info.**
+
 [# Prebuilt Binary
 
 '''NOTE:''' You do __not__ need to build ssphys unless you want to hack on the code, you need features which have been committed but are not yet in a release or nightly build, or you want to run the migration on Linux. Otherwise, simply [wiki:InstallingVss2Svn download the latest release or nightly zipfile]([[Page Outline]]]).

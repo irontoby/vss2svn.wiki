@@ -1,3 +1,8 @@
+**__NOTE__: This wiki page was converted from the [Google Code Repo Wiki]
+(https://code.google.com/p/vss2svn/wiki/Welcome). Some formatting may not
+have survived, and some links may be broken. See <a href="/irontoby/vss2svn/">
+the README page</a> for more info.**
+
 [# Running The Migration
 
 Converting your VSS database to Subversion is not a simple process. Believe me, I know how much you'd love to just push a button, convert your database, and be done with VSS forever. :)

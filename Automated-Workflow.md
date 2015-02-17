@@ -1,3 +1,8 @@
+**__NOTE__: This wiki page was converted from the [Google Code Repo Wiki]
+(https://code.google.com/p/vss2svn/wiki/Welcome). Some formatting may not
+have survived, and some links may be broken. See <a href="/irontoby/vss2svn/">
+the README page</a> for more info.**
+
 On the mailing list, Jonathan Perret [wrote](http://lists.pumacode.org/pipermail/vss2svn-users-lists.pumacode.org/2007-February/000960.html) the following guideline to setup an automated conversion workflow :
 
 In case anyone is interested, here is the complete workflow I used for our migration :

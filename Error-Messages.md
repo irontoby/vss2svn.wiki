@@ -1,3 +1,8 @@
+**__NOTE__: This wiki page was converted from the [Google Code Repo Wiki]
+(https://code.google.com/p/vss2svn/wiki/Welcome). Some formatting may not
+have survived, and some links may be broken. See <a href="/irontoby/vss2svn/">
+the README page</a> for more info.**
+
 [# Error messages and how to deal with them
 
 This is not necessarily a complete list of errors.  If you encounter a new error and figure out a workaround or a fix, please note it here.  If the error occurs when loading the dumpfile see also FixingTheDumpfile

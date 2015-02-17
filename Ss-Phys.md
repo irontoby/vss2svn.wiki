@@ -1,3 +1,8 @@
+**__NOTE__: This wiki page was converted from the [Google Code Repo Wiki]
+(https://code.google.com/p/vss2svn/wiki/Welcome). Some formatting may not
+have survived, and some links may be broken. See <a href="/irontoby/vss2svn/">
+the README page</a> for more info.**
+
 ## Introduction
 
 VSS stores all information in so called phyiscal files. These are stored under the data folder in the VSS archive. For every item there are actually two files of interest. One file is the history of the item, the other file is an exact copy of the last version of the file. The history file is named incrementally with 8 letters, starting with AAAAAAAA. The last version is always stored in a file with the same name, but with an extension ".A" or ".B".

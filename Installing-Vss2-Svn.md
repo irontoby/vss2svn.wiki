@@ -1,3 +1,8 @@
+**__NOTE__: This wiki page was converted from the [Google Code Repo Wiki]
+(https://code.google.com/p/vss2svn/wiki/Welcome). Some formatting may not
+have survived, and some links may be broken. See <a href="/irontoby/vss2svn/">
+the README page</a> for more info.**
+
 # Downloading and Installing Vss2Svn
 
 The latest released Win32 version of vss2svn can always be downloaded from [This program is released as a zipfile containing `vss2svn.exe` (the main Perl script contained in an executable format) and `ssphys.exe` (a helper program which will be called by vss2svn.exe). You do not need to have Perl or any other libraries installed in order to use a released zipfile.
