@@ -9,7 +9,7 @@ Welcome to the new site for the Vss2Svn project.
 
 ## About This Project
 
-**vss2svn** is a Perl script (vss2svn.pl) and accompanying C program (ssphys.exe) to migrate revision history from a Microsoft Visual [[Source Safe]] (VSS) database to a [Subversion](http://subversion.tigris.org/) repository.
+**vss2svn** is a Perl script (vss2svn.pl) and accompanying C program (ssphys.exe) to migrate revision history from a Microsoft Visual [[Source Safe]] (VSS) database to a [[Subversion]] repository.
 
 This combination of programs was designed by reverse-engineering the backend database structure of Microsoft's VSS repository. In doing so, we have made progress towards overcoming the inability of even Microsoft's own API to properly recover deep history from VSS. This also means that you don't actually need a copy of VSS or its libraries to convert your repository.
 
@@ -19,8 +19,8 @@ You may have noticed that, unlike most open-source projects, this site does not 
 
 The following sections will describe how to convert your VSS repository to Subversion.
 
- 1. [Download and install Vss2Svn](InstallingVss2Svn)
- 1. [Optional: Download and install ssphys](InstallingSsPhys)
+ 1. [Download and install Vss2Svn](Installing-Vss2-Svn)
+ 1. [Optional: Download and install ssphys](Installing-Ss-Phys)
  1. [[Running The Migration|Running the migration]]
 
 See also the [[Glossary]] to understand the terms used within this project.
@@ -31,7 +31,7 @@ See the [## Support / Mailing List
 
 For help using vss2svn, please send questions to the vss2svn Google Group at http://groups.google.com/group/vss2svn.
 
-You can also the old mailing list archive, or access news (NNTP) and web feed (RSS) versions of it [http://dir.gmane.org/gmane.comp.version-control.subversion.vss2svn.user from its Gmane interface](FAQ].). Note that this archive is for reference only, and no new emails can be sent to the old group.
+You can also the old mailing list archive, or access news (NNTP) and web feed (RSS) versions of it [http://dir.gmane.org/gmane.comp.version-control.subversion.vss2svn.user] from its Gmane interface. Note that this archive is for reference only, and no new emails can be sent to the old group.
 
 ## Vss2Svn Source Code
 
