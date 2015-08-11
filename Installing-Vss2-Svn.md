@@ -7,7 +7,7 @@ the README page</a> for more info.**
 
 The latest released Win32 version of vss2svn can always be downloaded from [This program is released as a zipfile containing `vss2svn.exe` (the main Perl script contained in an executable format) and `ssphys.exe` (a helper program which will be called by vss2svn.exe). You do not need to have Perl or any other libraries installed in order to use a released zipfile.
 
-The current recommended release is [http://www.pumacode.org/download/vss2svn/vss2svn-0.11.0.zip 0.11.0](/download/vss2svn/].).
+The current recommended release is [master.zip](/irontoby/vss2svn/archive/master.zip].).
 
 # Nightly Builds
 
@@ -81,7 +81,7 @@ emerge -n module-build XML-Simple Time-modules DBD-SQLite2 DBI Tie-IxHash Text-G
 
 # Running Vss2Svn on Windows with Activestate perl
 
-get activestate perl([http://www.activestate.com/Products/activeperl/download.mhtml]) and install it.
+get activestate perl(http://www.activestate.com/Products/activeperl/download.mhtml) and install it.
 
 # Getting the required perl modules
 
